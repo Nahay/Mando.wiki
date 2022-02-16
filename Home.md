@@ -1,4 +1,4 @@
-# Présentation
+# Sommaire
 
 [Partie utilisateur](https://github.com/Nahay/Mando/wiki/Partie-Utilisateur)
 - [Accueil](https://github.com/Nahay/Mando/wiki/Partie-Utilisateur#accueil)
