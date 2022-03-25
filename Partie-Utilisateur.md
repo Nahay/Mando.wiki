@@ -20,7 +20,7 @@ Le panel Inscrpition va permettre de se créer un compte utilisateur.
 
 Le nom d'utilisateur devra être unique.
 
-⚠️  Un compte admin se crée via la base de données.
+⚠️  Un compte admin se crée via la base de données, car un compte créé aura l'attribut 'isAdmin' à 0.
 
 <br/>
 
